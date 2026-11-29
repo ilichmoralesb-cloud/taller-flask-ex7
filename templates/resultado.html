@@ -1,0 +1,11 @@
+{% if compra %}
+<section class="resultado" aria-label="Resultado de la compra">
+    <p>Nombre del cliente: {{ nombre }}</p>
+    <p>Total sin descuento: ${{ "{:,}".format(compra[0]).replace(",", ".") }}</p>
+    <p>El descuento es: ${{ "{:,}".format(compra[1]).replace(",", ".") }}</p>
+    <p>El total a pagar es de: ${{ "{:,}".format(compra[2]).replace(",", ".") }}</p>
+</section>
+{% endif %}
+{% if mensaje %}
+<p class="resultado" role="status">{{ mensaje }}</p>
+{% endif %}
